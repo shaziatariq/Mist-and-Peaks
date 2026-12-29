@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mist & Peaks | Explore Northern Pakistan</title>
+    <meta name="description"
+        content="Discover Hunza, Skardu, Swat and more with Mist & Peaks. Explore destinations, plan your budget and book your trip to northern Pakistan.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icon/favicon-icon.svg">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">
+            <img src="assets/logo/logo-light.svg" alt="Mist & Peaks" class="logo">
+        </a>
+
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan-trip.html">Plan Your Trip</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><button class="theme-btn">🌙 Dark</button></li>
+        </ul>
+    </nav>
+
+
+    <main class="booking-page">
+
+        <section class="booking-banner">
+            <div>
+                <span>YOUR JOURNEY STARTS HERE</span>
+                <h1>Complete Your Booking</h1>
+                <p>Just a few more details before your Northern Pakistan adventure begins.</p>
+            </div>
+        </section>
+
+        <section class="booking-content">
+
+            <div class="section-heading">
+                <span>FINAL STEP</span>
+                <h2>Your Travel Details</h2>
+                <p>Review your trip and provide your contact information.</p>
+            </div>
+
+            <div class="booking-layout">
+
+                <!-- TRIP SUMMARY -->
+                <div class="booking-summary">
+                    <h3>Your Trip Summary</h3>
+
+                    <div id="booking-trip-info"></div>
+
+                    <div class="booking-price">
+                        <span>Estimated Total</span>
+                        <h2 id="booking-total">Rs. 0</h2>
+                    </div>
+
+                    <button type="button" id="clear-trip" class="clear-trip-btn">
+                        Clear Trip
+                    </button>
+                </div>
+
+                <!-- BOOKING FORM -->
+                <form class="booking-form" id="final-booking-form">
+
+                    <h3>Personal Information</h3>
+
+                    <div class="form-group">
+                        <label for="booking-name">Full Name</label>
+                        <input type="text" id="booking-name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-email">Email Address</label>
+                        <input type="email" id="booking-email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-phone">Phone Number</label>
+                        <input type="tel" id="booking-phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-message">Additional Requests</label>
+                        <textarea id="booking-message" placeholder="Any special requests?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Confirm Booking →
+                    </button>
+
+                    <div id="booking-success">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="assets/logo/logo-light.svg" alt="Mist & Peaks" class="logo">
+                </a>
+                <p>Explore the valleys, lakes and peaks of northern Pakistan.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="plan-trip.html">Plan Your Trip</a>
+                <a href="booking.html">Booking</a>
+            </div>
+
+            <div>
+                <h3>Destinations</h3>
+                <a href="trip-details.html?place=Hunza">Hunza</a>
+                <a href="trip-details.html?place=Skardu">Skardu</a>
+                <a href="trip-details.html?place=Swat">Swat</a>
+                <a href="trip-details.html?place=Naran">Naran</a>
+                <a href="trip-details.html?place=Fairy%20Meadows">Fairy Meadows</a>
+                <a href="trip-details.html?place=Neelum">Neelum</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Lahore, Pakistan</p>
+                <a href="mailto:hello@example.com">hello@example.com</a>
+                <a href="about.html">Send us a message</a>
+            </div>
+        </div>
+
+        <p class="footer-bottom">© 2026 Mist & Peaks. All rights reserved. · <a href="https://open-meteo.com/">Weather
+                data by Open-Meteo</a></p>
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
