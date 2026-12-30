@@ -3585,3 +3585,34 @@ button {
     }
 
 }
+
+/* ===== MOBILE COST CARDS FIX ===== */
+
+@media (max-width: 600px) {
+
+    .cost-options {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 18px;
+    }
+
+    .cost-card {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: auto;
+        padding: 22px 18px;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .cost-card p,
+    .cost-card h3,
+    .cost-card li {
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.6;
+    }
+
+}
